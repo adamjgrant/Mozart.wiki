@@ -37,3 +37,19 @@ The api then calls
 
       return $.post(params);
     }
+
+You can also edit the `base_name` and `name` to something more specific to your implementation
+
+**config.js**
+
+    m$.number_collector.config.router = {
+      base_url: "/admin/numbers/",
+      name: "number",
+      routes: {
+        create: {
+          url: "#{base_url}#{name}/",
+          method: "POST"
+        },
+        // ...
+      }
+    }
