@@ -1,5 +1,9 @@
 # Mozart Guides
 
+[Hello World](hello world)
+
+    <div data-component="hello_world"></div>
+
 [Create ajax routing for a component](ajax routing)
 
     <div data-component="number_collector">
