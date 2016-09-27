@@ -1,5 +1,18 @@
 # Mozart Guides
 
+[Create ajax routing for a component](ajax routing)
+
+    <div data-component="number_collector">
+      <input type="tel" />
+      <button id="send">Send</button>
+    </div>
+
+    m$.number_collector.events = function(_$) {
+      _$("#send").click(function() {
+        _$.api.create({ number: _$("input").val(); });
+      });
+    }
+
 [Pass backend variables to components](m$.store)
 
     m$.store = {
