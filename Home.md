@@ -17,6 +17,8 @@
       });
     }
 
+[Set API after run](Set-API-after-run)
+
 [Pass backend variables to components](m$.store)
 
     m$.store = {
