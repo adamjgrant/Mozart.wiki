@@ -1,4 +1,5 @@
 # Mozart Guides
+## Click on the titles for full details
 
 [Hello World](hello world)
 
@@ -18,6 +19,14 @@
     }
 
 [Set API after run](Set-API-after-run)
+
+    m$.mycomponent.events = function(_$) {
+      _$("p").click(function() {
+        _$.set_api({
+          another_function: function(_$, options) {}
+        });
+      });
+    }
 
 [Pass backend variables to components](m$.store)
 
